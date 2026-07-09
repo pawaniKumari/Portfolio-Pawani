@@ -6,7 +6,7 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://yourportfolio.com'),
-  title: 'Your Name - Software Engineer',
+  title: 'Pawani Kumari',
   description:
     'Portfolio of a passionate software engineering undergraduate building exceptional digital experiences.',
   openGraph: {
